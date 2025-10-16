@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: #000000;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+html, body {
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    -o-user-select: none;
+    -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+    -webkit-touch-callout: none;
+    -webkit-text-size-adjust: none;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-overflow-scrolling: touch;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+    -webkit-scrollbar: none;
+    -webkit-scrollbar-thumb: none;
+    -webkit-scrollbar-track: none;
+    -webkit-scrollbar-button: none;
+    -webkit-scrollbar-corner: none;
+}
+
+h5 a:hover{
+    background-color: #32e6b9;
+}
+
+.u header ul li a:hover{
+    background-color: #32e6b9;
+}
+
+.u header ul li a{
+    text-decoration: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    letter-spacing: 2px;
+    position: sticky;
+}
+
+head, body h5{
+    color: white;
+    text-align: center;
+    margin: 10px;
+    font-weight: 600;
+    font-size: 20px;
+    letter-spacing: 1px;
+    user-select: none;
+}
